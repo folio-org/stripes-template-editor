@@ -1693,10 +1693,10 @@
     redux "^4.2.1"
     uuid "^9.0.0"
 
-"@folio/stripes-core@^11.0.0":
-  version "11.1.1099000000001625"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-core/-/stripes-core-11.1.1099000000001625.tgz#0c4d7f06f608fd97343ef4998a350f7b1e93e026"
-  integrity sha512-ttqgD9FZKeb9TS9EAwjcm9hHpjq6uy5/SXOFq5Vfn6i0HZya1qgSMFg8OsWGfDYCaRBo3QoNno6A+QRSCOhpHg==
+"@folio/stripes-core@^11.2.0":
+  version "11.2.1099000000002139"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-core/-/stripes-core-11.2.1099000000002139.tgz#7dde6af31da6b57a3978399ce5813a10a2cafa2e"
+  integrity sha512-9+J3UqgxV+IYhH8njmopq//AaLdnEuy0ddvwRXHqrdY5ToO1mqmBWhKQKvGZ4uCW/qwCh2oZhn/5n9FsmGNBew==
   dependencies:
     "@apollo/client" "^3.2.1"
     "@module-federation/runtime" "^2.0.0"
@@ -1727,12 +1727,13 @@
     regenerator-runtime "^0.13.10"
     rtl-detect "^1.0.2"
     rxjs "^6.6.3"
+    semver "^7.7.2"
     use-deep-compare "^1.1.0"
 
-"@folio/stripes-final-form@^9.0.0":
-  version "9.0.1099000000000114"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-final-form/-/stripes-final-form-9.0.1099000000000114.tgz#9bd21c91b263338dcfdc27685be650d1928df86b"
-  integrity sha512-uDcuIM7EfQf88T5uYXr195prOWVU2/1P5HTU84Y5utoELQiIFwFNjNMDW83Nq3wfxop+fmXqb1AC89+tSuarEQ==
+"@folio/stripes-final-form@^10.0.0":
+  version "10.0.1099000000000173"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-final-form/-/stripes-final-form-10.0.1099000000000173.tgz#d806fd81fcc7e61cdbff8c3d0908dfdaf4087d71"
+  integrity sha512-sQ5+ePy3voidOqbDhnA/dG0Qdz0ROqHzuIWy9M3WwN2pBZEKAkJGiQCvpZ6SVLVZGUwl6hGf9qycd8DgC+YQ3w==
   dependencies:
     final-form "^4.18.2"
     final-form-arrays "^3.0.1"
@@ -1742,19 +1743,14 @@
     react-final-form "^6.3.0"
     react-final-form-arrays "^3.1.0"
 
-"@folio/stripes-form@^10.0.0":
-  version "10.0.1099000000000098"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-form/-/stripes-form-10.0.1099000000000098.tgz#5d9cde200448daeb0a277e1688e2af92d7aaaaba"
-  integrity sha512-ovn2F5VNwBZtGjtZ2Af0F84SdDgbUxKh/2G/ZIeQCe66v3s48Cgz42Z4ttQ1b5Zl34RAVY9kVktWkFqiXPcjQg==
+"@folio/stripes-form@^11.0.0":
+  version "11.0.1099000000000147"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-form/-/stripes-form-11.0.1099000000000147.tgz#58676f693aae9a1ad388d4c196f54cd94616676b"
+  integrity sha512-PVIJs9yot8ENVZ2i/9juNxIOFI8/lClnlV4aQ9QeGDMrpIdd3QAv7VG9jc/raTJzGiyCtgUR7HH6ZqkCczyyIw==
   dependencies:
     flat "^5.0.2"
     prop-types "^15.5.10"
     redux-form "^8.3.0"
-
-"@folio/stripes-logger@^1.0.0":
-  version "1.0.100012"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-logger/-/stripes-logger-1.0.100012.tgz#1362cceff6aa31af4687604f6fc3fd8ba33bde67"
-  integrity sha512-MDJaynBk+5c+Cu5EPnAbQBb+ja8zphSeOSTqAsaY3Ghh4YewYgNW4U243jdeaO85wYqMVK3R7Tqq2kJvRNS4xA==
 
 "@folio/stripes-react-hotkeys@^3.0.0", "@folio/stripes-react-hotkeys@^3.2.1":
   version "3.2.10990000000048"
@@ -1795,9 +1791,9 @@
     uuid "^9.0.0"
 
 "@folio/stripes-testing@^3.0.0":
-  version "3.1.10000011260"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-testing/-/stripes-testing-3.1.10000011260.tgz#05573c689efdc574652ae774a6ec4867edd9480b"
-  integrity sha512-yJm+yIAZm2wSpJDgtVYKQPWN5WMY2RO8dSTs6F1lNETF/97PxlL9afEmaBmEN13vUlowlL9TbQ95MPidDo5Z4g==
+  version "3.1.1"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-testing/-/stripes-testing-3.1.1.tgz#14b44093d20fb6aaaeef560e6fb456ffc3c54c62"
+  integrity sha512-sRpoFNZ7KAZSef0wo0HdA4ub1/q0xoj4igfeo/uW5O/qQMThjGgUeqJNqowJLROWRI3cIqYvxqRXfp+gYkErgA==
   dependencies:
     "@bigtest/interactor" "^0.28.1"
     date-fns "^2.16.1"
@@ -1904,20 +1900,20 @@
     webpack-virtual-modules "^0.4.3"
 
 "@folio/stripes@^10.0.0":
-  version "10.1.1099000000000223"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes/-/stripes-10.1.1099000000000223.tgz#891e69dbfbcbfaa85c9cf7eef7628bb94971aa0f"
-  integrity sha512-Ydy3XAT70cd1nwxf+M1TARyJNi6G1Jhi5i++T7pbAz6cmSbh/tLLc/urbx7e2Gv6UuAueQsNJbHPmFR7QHz/dQ==
+  version "10.2.1099000000000289"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes/-/stripes-10.2.1099000000000289.tgz#4ad1629e4a76e3a43a22473a62a12e3205e37c38"
+  integrity sha512-xZ0ypv6LdPCXbcffwGYtxdLiNSatWCx9aa8QfUpdQnKQ2dqBHjI9HOvnak3xIOWi2ijWTlKovKxREt1n63bBIQ==
   dependencies:
     "@folio/stripes-components" "^13.0.0"
     "@folio/stripes-connect" "^10.0.0"
-    "@folio/stripes-core" "^11.0.0"
-    "@folio/stripes-final-form" "^9.0.0"
-    "@folio/stripes-form" "^10.0.0"
-    "@folio/stripes-logger" "^1.0.0"
+    "@folio/stripes-core" "^11.2.0"
+    "@folio/stripes-final-form" "^10.0.0"
+    "@folio/stripes-form" "^11.0.0"
     "@folio/stripes-smart-components" "^10.0.0"
     "@folio/stripes-types" "^3.0.0"
     "@folio/stripes-ui" "^3.0.0"
     "@folio/stripes-util" "^7.0.0"
+    categorical-logger "^1.0.0"
     redux "^4.2.1"
 
 "@formatjs/cli-lib@^6.1.3":
@@ -4806,6 +4802,11 @@ capital-case@^1.0.4:
     no-case "^3.0.4"
     tslib "^2.0.3"
     upper-case-first "^2.0.2"
+
+categorical-logger@^1.0.0:
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/categorical-logger/-/categorical-logger-1.0.0.tgz#dc93d3f3cc1a281261ab63d5698ddd646ae45cd2"
+  integrity sha512-/7547NN23px6XFVVs+gtpkWZYuy8JlI6O9sy9G37m8qiuMpbn6dGECKb/QEk0UVFmN7S8Ynl0kQadPzs65+G3Q==
 
 chalk@3.0.0, chalk@^3.0.0:
   version "3.0.0"
@@ -11234,10 +11235,10 @@ react-titled@^2.0.0:
   resolved "https://registry.yarnpkg.com/react-titled/-/react-titled-2.1.0.tgz#718f1dd01c19b891f20de33febe136b840232554"
   integrity sha512-ZK6V5h7ahPNFaXWccC/CXXMnr9KOeoEND20XAICfwhB3utpfRyx69nPksDKW+zAHZw/ZCHrPANyblKKzw8BHhA==
 
-react-to-print@^2.3.2:
-  version "2.15.1"
-  resolved "https://registry.yarnpkg.com/react-to-print/-/react-to-print-2.15.1.tgz#c9a6732cadf1118fc90d886b54a9388c419561b9"
-  integrity sha512-1foogIFbCpzAVxydkhBiDfMiFYhIMphiagDOfcG4X/EcQ+fBPqJ0rby9Wv/emzY1YLkIQy/rEgOrWQT+rBKhjw==
+react-to-print@^3.3.0:
+  version "3.3.0"
+  resolved "https://registry.yarnpkg.com/react-to-print/-/react-to-print-3.3.0.tgz#7c893951b2c621a1c2190cb57a88af40852b129c"
+  integrity sha512-7j9GIeNZA9glZlbv9mIbIHDOOx+WYfRMbJzh04NiSKjdaeGkxJuKjJQrtRuNKtt5AvEVVjrLCPokZ9yJX51Fvg==
 
 react-transition-group@^4.4.5:
   version "4.4.5"
@@ -11790,6 +11791,11 @@ semver@^7.1.3, semver@^7.2.1, semver@^7.3.4, semver@^7.3.5, semver@^7.3.7, semve
   version "7.7.4"
   resolved "https://registry.yarnpkg.com/semver/-/semver-7.7.4.tgz#28464e36060e991fa7a11d0279d2d3f3b57a7e8a"
   integrity sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==
+
+semver@^7.7.2:
+  version "7.8.6"
+  resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
+  integrity sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
 
 send@~0.19.0, send@~0.19.1:
   version "0.19.2"
