@@ -1,0 +1,13 @@
+/* Spacing uses padding, not margin: stripes-components resets the margin of
+   every .editor-preview descendant in its global.css. */
+
+.errorDetail {
+  overflow-x: auto;
+  padding-top: 0.5rem;
+  font-size: 0.85rem;
+  white-space: pre;
+}
+
+.bodyLabel {
+  padding-top: 0.5rem;
+}

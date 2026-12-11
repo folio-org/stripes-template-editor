@@ -61,6 +61,8 @@ class TemplateEditor extends React.Component {
     rows: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
     previewRenderer: PropTypes.oneOf(['regex', 'backend']),
     previewContext: PropTypes.object,
+    previewSubject: PropTypes.string,
+    previewTemplateResolver: PropTypes.string,
     disabled: PropTypes.bool,
     intl: PropTypes.object,
   };
@@ -283,6 +285,8 @@ class TemplateEditor extends React.Component {
       rows,
       previewRenderer,
       previewContext,
+      previewSubject,
+      previewTemplateResolver,
       disabled,
       intl: { formatMessage }
     } = this.props;
@@ -361,6 +365,8 @@ class TemplateEditor extends React.Component {
           onClose={this.closePreviewDialog}
           previewRenderer={previewRenderer}
           previewContext={previewContext}
+          previewSubject={previewSubject}
+          previewTemplateResolver={previewTemplateResolver}
         />
         <TokensModal
           isOpen={showTokensDialog}

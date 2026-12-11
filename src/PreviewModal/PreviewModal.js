@@ -22,6 +22,8 @@ const PreviewModal = ({
   onClose,
   previewRenderer = 'regex',
   previewContext,
+  previewSubject,
+  previewTemplateResolver,
 }) => {
   const contentRef = useRef(null);
   const print = useReactToPrint({ contentRef });
@@ -65,6 +67,8 @@ const PreviewModal = ({
     ? (
       <BackendPreview
         templateBody={previewTemplate}
+        templateSubject={previewSubject}
+        templateResolver={previewTemplateResolver}
         context={previewContext}
         fallback={regexContent}
       />
@@ -98,6 +102,8 @@ PreviewModal.propTypes = {
   onClose: PropTypes.func.isRequired,
   previewRenderer: PropTypes.oneOf(['regex', 'backend']),
   previewContext: PropTypes.object,
+  previewSubject: PropTypes.string,
+  previewTemplateResolver: PropTypes.string,
 };
 
 export default PreviewModal;
