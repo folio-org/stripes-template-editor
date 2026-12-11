@@ -1791,9 +1791,9 @@
     uuid "^9.0.0"
 
 "@folio/stripes-testing@^3.0.0":
-  version "3.1.10000011260"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-testing/-/stripes-testing-3.1.10000011260.tgz#05573c689efdc574652ae774a6ec4867edd9480b"
-  integrity sha512-yJm+yIAZm2wSpJDgtVYKQPWN5WMY2RO8dSTs6F1lNETF/97PxlL9afEmaBmEN13vUlowlL9TbQ95MPidDo5Z4g==
+  version "3.1.1"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-testing/-/stripes-testing-3.1.1.tgz#14b44093d20fb6aaaeef560e6fb456ffc3c54c62"
+  integrity sha512-sRpoFNZ7KAZSef0wo0HdA4ub1/q0xoj4igfeo/uW5O/qQMThjGgUeqJNqowJLROWRI3cIqYvxqRXfp+gYkErgA==
   dependencies:
     "@bigtest/interactor" "^0.28.1"
     date-fns "^2.16.1"
