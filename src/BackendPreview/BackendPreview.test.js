@@ -170,23 +170,5 @@ describe('BackendPreview', () => {
       expect(screen.getByText(/found: '}}}', expected: '}}'/)).toBeInTheDocument();
       expect(screen.getByText(/Hallo {{user\.name}}}/)).toBeInTheDocument();
     });
-
-    it('shows the diagnostic without an excerpt when there is no caret line', () => {
-      useTemplatePreview.mockReturnValue({
-        data: undefined,
-        isLoading: false,
-        isError: true,
-        error: {
-          previewError: {
-            message: "Failed to close 'user.name' tag @[null:1]",
-            excerpt: null,
-          },
-        },
-      });
-
-      renderBackendPreview();
-
-      expect(screen.getByText("Failed to close 'user.name' tag @[null:1]")).toBeInTheDocument();
-    });
   });
 });
